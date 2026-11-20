@@ -1,0 +1,495 @@
+{
+  "dataset": "ecommerce",
+  "profiles": {
+    "implicit_pro_300_cold": {
+      "goal": "promotion",
+      "target_group": "cold",
+      "tables": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "parameters": {
+        "max_epoch": 100,
+        "step_per_epoch": 100,
+        "repeat_per_collect": 15,
+        "collect_per_step": 100,
+        "episode_per_test": 1,
+        "weight_decay": 0,
+        "batch_size": 16,
+        "agn_lr": 0.001,
+        "agn_meta_lr": 0.001,
+        "budget_lr": 0.001,
+        "use_lr_decay": 0,
+        "num_cpus": 5,
+        "surrogate_epochs": 100,
+        "epsilon": 0.2,
+        "train_cluster_w_target": 1,
+        "hidden_size": 64,
+        "embedding_size": 64,
+        "num_heads": 1,
+        "use_cluster_input": 1,
+        "act_name": "relu",
+        "budget_embedding_size": 8,
+        "use_tanh": 1,
+        "use_orthogonal_init": 1,
+        "budget_network_agn_name": "Budget_Beta",
+        "budget_dist_name": "beta",
+        "policy_h_sizes": "[256, 256, 256]",
+        "meta_policy_h_sizes": "[64, 32, 16]",
+        "env_name": "AttackEnvRet",
+        "n_vocab": 14741,
+        "agn_num": 10,
+        "act_mask_num": 1,
+        "promote": 1,
+        "use_rating": 0,
+        "hr_scale": 1000.0,
+        "ndcg_scale": 1000.0,
+        "policy_name": "PPOMarlPolicyNoC",
+        "action_num": 1,
+        "grad_norm": 10.0,
+        "entropy_factor": 0.01,
+        "meta_entropy_factor": 0.01,
+        "rating_entropy_factor": 0.01,
+        "budget_entropy_factor": 0.01,
+        "use_hier": 1,
+        "split_trunk": 1,
+        "split_time": 30,
+        "max_batchsize": 8,
+        "use_init": 1,
+        "behavior_w": 0.01,
+        "behavior_rating_w": 0.01,
+        "init_type": "xavier",
+        "last_layer_scale": 0.001,
+        "norm_adv_before": 1,
+        "test_repeat": 0,
+        "buffer_size": 300000,
+        "meta_act_num": 3,
+        "network_agn_name": "MultiAgn",
+        "total_time_budget": 300,
+        "max_time_budget": 240,
+        "min_ratio": 0.03,
+        "max_ratio": 0.73
+      },
+      "source_inputs": {
+        "item_dic_path": {
+          "path": "processed/item_dic.json"
+        },
+        "target_item_file": {
+          "path": "target_items/implicit_target_items_pro_cold.json"
+        },
+        "train_cluster_file": {
+          "path": "train_clusters/implicit_train_items_pro_cold.json"
+        },
+        "surrogate_data_path": {
+          "path": "surrogate",
+          "files": [
+            "train.csv",
+            "item2id.txt",
+            "user2id.txt"
+          ]
+        },
+        "data_path": {
+          "path": "raw",
+          "files": [
+            "ecommerce/ecommerce.inter"
+          ]
+        }
+      }
+    },
+    "implicit_pro_300_med": {
+      "goal": "promotion",
+      "target_group": "med",
+      "tables": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "parameters": {
+        "max_epoch": 100,
+        "step_per_epoch": 100,
+        "repeat_per_collect": 15,
+        "collect_per_step": 100,
+        "episode_per_test": 1,
+        "weight_decay": 0,
+        "batch_size": 16,
+        "agn_lr": 0.001,
+        "agn_meta_lr": 0.001,
+        "budget_lr": 0.001,
+        "use_lr_decay": 0,
+        "num_cpus": 5,
+        "surrogate_epochs": 100,
+        "epsilon": 0.2,
+        "train_cluster_w_target": 1,
+        "hidden_size": 64,
+        "embedding_size": 64,
+        "num_heads": 1,
+        "use_cluster_input": 1,
+        "act_name": "relu",
+        "budget_embedding_size": 64,
+        "use_tanh": 1,
+        "use_orthogonal_init": 1,
+        "budget_network_agn_name": "Budget_Beta",
+        "budget_dist_name": "beta",
+        "policy_h_sizes": "[256, 256, 256]",
+        "meta_policy_h_sizes": "[64, 32, 16]",
+        "env_name": "AttackEnvRet",
+        "n_vocab": 14741,
+        "agn_num": 10,
+        "act_mask_num": 1,
+        "promote": 1,
+        "use_rating": 0,
+        "hr_scale": 1000.0,
+        "ndcg_scale": 1000.0,
+        "policy_name": "PPOMarlPolicyNoC",
+        "action_num": 1,
+        "grad_norm": 10.0,
+        "entropy_factor": 0.01,
+        "meta_entropy_factor": 0.01,
+        "rating_entropy_factor": 0.01,
+        "budget_entropy_factor": 0.01,
+        "use_hier": 1,
+        "split_trunk": 1,
+        "split_time": 30,
+        "max_batchsize": 8,
+        "use_init": 1,
+        "behavior_w": 0.01,
+        "behavior_rating_w": 0.01,
+        "init_type": "xavier",
+        "last_layer_scale": 0.001,
+        "norm_adv_before": 1,
+        "test_repeat": 0,
+        "buffer_size": 300000,
+        "meta_act_num": 3,
+        "network_agn_name": "MultiAgn",
+        "total_time_budget": 300,
+        "max_time_budget": 240,
+        "min_ratio": 0.03,
+        "max_ratio": 0.73
+      },
+      "source_inputs": {
+        "item_dic_path": {
+          "path": "processed/item_dic.json"
+        },
+        "target_item_file": {
+          "path": "target_items/implicit_target_items_pro_med.json"
+        },
+        "train_cluster_file": {
+          "path": "train_clusters/implicit_train_items_pro_med.json"
+        },
+        "surrogate_data_path": {
+          "path": "surrogate",
+          "files": [
+            "train.csv",
+            "item2id.txt",
+            "user2id.txt"
+          ]
+        },
+        "data_path": {
+          "path": "raw",
+          "files": [
+            "ecommerce/ecommerce.inter"
+          ]
+        }
+      }
+    },
+    "implicit_pro_300_pop": {
+      "goal": "promotion",
+      "target_group": "pop",
+      "tables": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "parameters": {
+        "max_epoch": 200,
+        "step_per_epoch": 100,
+        "repeat_per_collect": 15,
+        "collect_per_step": 100,
+        "episode_per_test": 1,
+        "weight_decay": 0,
+        "batch_size": 16,
+        "agn_lr": 0.0003,
+        "agn_meta_lr": 0.0003,
+        "budget_lr": 0.0003,
+        "use_lr_decay": 0,
+        "num_cpus": 5,
+        "surrogate_epochs": 100,
+        "epsilon": 0.2,
+        "train_cluster_w_target": 1,
+        "hidden_size": 64,
+        "embedding_size": 64,
+        "num_heads": 1,
+        "use_cluster_input": 1,
+        "act_name": "relu",
+        "budget_embedding_size": 8,
+        "use_tanh": 1,
+        "use_orthogonal_init": 1,
+        "budget_network_agn_name": "Budget_Beta",
+        "budget_dist_name": "beta",
+        "policy_h_sizes": "[256, 256, 256]",
+        "meta_policy_h_sizes": "[64, 32, 16]",
+        "env_name": "AttackEnvRet",
+        "n_vocab": 14741,
+        "agn_num": 10,
+        "act_mask_num": 1,
+        "promote": 1,
+        "use_rating": 0,
+        "hr_scale": 1000.0,
+        "ndcg_scale": 1000.0,
+        "policy_name": "PPOMarlPolicyNoC",
+        "action_num": 1,
+        "grad_norm": 0.5,
+        "entropy_factor": 0.001,
+        "meta_entropy_factor": 0.001,
+        "rating_entropy_factor": 0.01,
+        "budget_entropy_factor": 0.01,
+        "use_hier": 1,
+        "split_trunk": 1,
+        "split_time": 120,
+        "max_batchsize": 8,
+        "use_init": 1,
+        "behavior_w": 0.01,
+        "behavior_rating_w": 0.01,
+        "init_type": "xavier",
+        "last_layer_scale": 0.001,
+        "norm_adv_before": 1,
+        "test_repeat": 0,
+        "buffer_size": 300000,
+        "meta_act_num": 3,
+        "network_agn_name": "MultiAgn",
+        "total_time_budget": 300,
+        "max_time_budget": 240,
+        "min_ratio": 0.03,
+        "max_ratio": 0.73
+      },
+      "source_inputs": {
+        "item_dic_path": {
+          "path": "processed/item_dic.json"
+        },
+        "target_item_file": {
+          "path": "target_items/implicit_target_items_pro_pop.json"
+        },
+        "train_cluster_file": {
+          "path": "train_clusters/implicit_train_items_pro_pop.json"
+        },
+        "surrogate_data_path": {
+          "path": "surrogate",
+          "files": [
+            "train.csv",
+            "item2id.txt",
+            "user2id.txt"
+          ]
+        },
+        "data_path": {
+          "path": "raw",
+          "files": [
+            "ecommerce/ecommerce.inter"
+          ]
+        }
+      }
+    },
+    "implicit_dem_1500_med": {
+      "goal": "demotion",
+      "target_group": "med",
+      "tables": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "parameters": {
+        "max_epoch": 100,
+        "step_per_epoch": 100,
+        "repeat_per_collect": 15,
+        "collect_per_step": 100,
+        "episode_per_test": 1,
+        "weight_decay": 0,
+        "batch_size": 16,
+        "agn_lr": 0.001,
+        "agn_meta_lr": 0.001,
+        "budget_lr": 0.001,
+        "use_lr_decay": 0,
+        "num_cpus": 5,
+        "surrogate_epochs": 100,
+        "epsilon": 0.2,
+        "train_cluster_w_target": 0,
+        "hidden_size": 64,
+        "embedding_size": 64,
+        "num_heads": 1,
+        "use_cluster_input": 1,
+        "act_name": "relu",
+        "budget_embedding_size": 64,
+        "use_tanh": 1,
+        "use_orthogonal_init": 1,
+        "budget_network_agn_name": "Budget_Beta",
+        "budget_dist_name": "beta",
+        "policy_h_sizes": "[256, 256, 256]",
+        "meta_policy_h_sizes": "[64, 32, 16]",
+        "env_name": "AttackEnvRet",
+        "n_vocab": 14741,
+        "agn_num": 50,
+        "act_mask_num": 1,
+        "promote": -1,
+        "use_rating": 0,
+        "hr_scale": 100.0,
+        "ndcg_scale": 100.0,
+        "policy_name": "PPOMarlPolicyNoC",
+        "action_num": 1,
+        "grad_norm": 10.0,
+        "entropy_factor": 0.01,
+        "meta_entropy_factor": 0.01,
+        "rating_entropy_factor": 0.01,
+        "budget_entropy_factor": 0.01,
+        "use_hier": 1,
+        "split_trunk": 1,
+        "split_time": 10,
+        "max_batchsize": 2,
+        "use_init": 1,
+        "behavior_w": 0.01,
+        "behavior_rating_w": 0.01,
+        "init_type": "xavier",
+        "last_layer_scale": 0.001,
+        "norm_adv_before": 1,
+        "test_repeat": 0,
+        "buffer_size": 60000,
+        "meta_act_num": 2,
+        "network_agn_name": "MultiAgn",
+        "total_time_budget": 1500,
+        "max_time_budget": 420,
+        "min_ratio": 0.015,
+        "max_ratio": 0.265
+      },
+      "source_inputs": {
+        "item_dic_path": {
+          "path": "processed/item_dic.json"
+        },
+        "target_item_file": {
+          "path": "target_items/implicit_target_items_dem_med.json"
+        },
+        "train_cluster_file": {
+          "path": "train_clusters/implicit_train_items_dem_med.json"
+        },
+        "surrogate_data_path": {
+          "path": "surrogate",
+          "files": [
+            "train.csv",
+            "item2id.txt",
+            "user2id.txt"
+          ]
+        },
+        "data_path": {
+          "path": "raw",
+          "files": [
+            "ecommerce/ecommerce.inter"
+          ]
+        }
+      }
+    },
+    "implicit_dem_1500_pop": {
+      "goal": "demotion",
+      "target_group": "pop",
+      "tables": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "parameters": {
+        "max_epoch": 100,
+        "step_per_epoch": 100,
+        "repeat_per_collect": 15,
+        "collect_per_step": 100,
+        "episode_per_test": 1,
+        "weight_decay": 0,
+        "batch_size": 16,
+        "agn_lr": 0.0003,
+        "agn_meta_lr": 0.0003,
+        "budget_lr": 0.0003,
+        "use_lr_decay": 0,
+        "num_cpus": 5,
+        "surrogate_epochs": 100,
+        "epsilon": 0.2,
+        "train_cluster_w_target": 0,
+        "hidden_size": 64,
+        "embedding_size": 64,
+        "num_heads": 1,
+        "use_cluster_input": 1,
+        "act_name": "relu",
+        "budget_embedding_size": 64,
+        "use_tanh": 1,
+        "use_orthogonal_init": 1,
+        "budget_network_agn_name": "Budget_Beta",
+        "budget_dist_name": "beta",
+        "policy_h_sizes": "[256, 256, 256]",
+        "meta_policy_h_sizes": "[64, 32, 16]",
+        "env_name": "AttackEnvRet",
+        "n_vocab": 14741,
+        "agn_num": 50,
+        "act_mask_num": 1,
+        "promote": -1,
+        "use_rating": 0,
+        "hr_scale": 100.0,
+        "ndcg_scale": 100.0,
+        "policy_name": "PPOMarlPolicyNoC",
+        "action_num": 1,
+        "grad_norm": 10.0,
+        "entropy_factor": 0.01,
+        "meta_entropy_factor": 0.01,
+        "rating_entropy_factor": 0.01,
+        "budget_entropy_factor": 0.01,
+        "use_hier": 1,
+        "split_trunk": 1,
+        "split_time": 10,
+        "max_batchsize": 2,
+        "use_init": 1,
+        "behavior_w": 0.01,
+        "behavior_rating_w": 0.01,
+        "init_type": "xavier",
+        "last_layer_scale": 0.001,
+        "norm_adv_before": 1,
+        "test_repeat": 0,
+        "buffer_size": 60000,
+        "meta_act_num": 2,
+        "network_agn_name": "MultiAgn",
+        "total_time_budget": 1500,
+        "max_time_budget": 420,
+        "min_ratio": 0.015,
+        "max_ratio": 0.265
+      },
+      "source_inputs": {
+        "item_dic_path": {
+          "path": "processed/item_dic.json"
+        },
+        "target_item_file": {
+          "path": "target_items/implicit_target_items_dem_pop.json"
+        },
+        "train_cluster_file": {
+          "path": "train_clusters/implicit_train_items_dem_pop.json"
+        },
+        "surrogate_data_path": {
+          "path": "surrogate",
+          "files": [
+            "train.csv",
+            "item2id.txt",
+            "user2id.txt"
+          ]
+        },
+        "data_path": {
+          "path": "raw",
+          "files": [
+            "ecommerce/ecommerce.inter"
+          ]
+        }
+      }
+    }
+  }
+}

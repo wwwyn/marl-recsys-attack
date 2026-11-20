@@ -1,0 +1,77 @@
+{
+  "format": "marl_behavior_data",
+  "schema_version": 1,
+  "feedback": "implicit",
+  "n_items": 1204,
+  "padding_id": 0,
+  "files": [
+    "item_mapping.json",
+    "train.npz",
+    "validation.npz",
+    "test.npz"
+  ],
+  "splits": {
+    "train": {
+      "file": "train.npz",
+      "rows": 6896,
+      "padded_width": 20,
+      "dtypes": {
+        "items": "int64",
+        "lengths": "int64",
+        "target_items": "int64",
+        "ratings": "int64",
+        "target_ratings": "float32",
+        "user_ids": "int64"
+      }
+    },
+    "validation": {
+      "file": "validation.npz",
+      "rows": 300,
+      "padded_width": 20,
+      "dtypes": {
+        "items": "int64",
+        "lengths": "int64",
+        "target_items": "int64",
+        "ratings": "int64",
+        "target_ratings": "float32",
+        "user_ids": "int64"
+      }
+    },
+    "test": {
+      "file": "test.npz",
+      "rows": 300,
+      "padded_width": 20,
+      "dtypes": {
+        "items": "int64",
+        "lengths": "int64",
+        "target_items": "int64",
+        "ratings": "int64",
+        "target_ratings": "float32",
+        "user_ids": "int64"
+      }
+    }
+  },
+  "source_metadata": {
+    "feedback": "implicit",
+    "source_files": {
+      "split_dataset": {
+        "path": "processed/sample_data-split.pkl",
+        "relative_to": "source root built by scripts/build_source_root.py",
+        "format": "pickle"
+      }
+    },
+    "mapping_source": "embedded in the split dataset",
+    "mapping_checked_against_dataset": {
+      "train": true,
+      "validation": true,
+      "test": true
+    },
+    "source_split_order": [
+      "train",
+      "validation",
+      "test"
+    ]
+  },
+  "split_policy": "train/validation/test preserved as stored; no resplit or row reordering",
+  "rating_policy": "raw finite source values preserved; no rescaling, rounding, or clamping"
+}

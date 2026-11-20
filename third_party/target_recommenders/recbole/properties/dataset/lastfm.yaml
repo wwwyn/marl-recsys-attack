@@ -1,0 +1,4 @@
+USER_ID_FIELD: user_id
+ITEM_ID_FIELD: artist_id
+load_col:
+inter: [user_id, artist_id]

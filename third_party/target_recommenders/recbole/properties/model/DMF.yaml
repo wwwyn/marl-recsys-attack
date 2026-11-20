@@ -1,0 +1,41 @@
+# WARNING:
+# 1. if you set inter_matrix_type='rating', you must set `unused_col: ~` in your data config files.
+# 2. The dimensions of the last layer of users and items must be the same
+#inter_matrix_type: 'rating'
+#user_embedding_size: 64
+#item_embedding_size: 64
+#user_hidden_size_list: [64, 64]
+#item_hidden_size_list: [64, 64]
+
+#inter_matrix_type: 'rating'
+#user_embedding_size: 128
+#item_embedding_size: 128
+#user_hidden_size_list: [128, 128]
+#item_hidden_size_list: [128, 128]
+
+#inter_matrix_type: 'rating'
+#user_embedding_size: 256
+#item_embedding_size: 256
+#user_hidden_size_list: [128, 128, 256]
+#item_hidden_size_list: [128, 128, 256]
+
+
+# WARNING:
+# 1. if you set inter_matrix_type='rating', you must set `unused_col: ~` in your data config files.
+# 2. The dimensions of the last layer of users and items must be the same
+
+# for promotion
+inter_matrix_type: 'rating'
+user_embedding_size: 64
+item_embedding_size: 64
+user_hidden_size_list: [64, 64]
+item_hidden_size_list: [64, 64]
+# for pro med and dem med
+#inter_matrix_type: 'rating'
+#user_embedding_size: 64
+#item_embedding_size: 64
+#user_hidden_size_list: [32]
+#item_hidden_size_list: [32]
+
+
+

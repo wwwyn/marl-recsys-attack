@@ -1,0 +1,37 @@
+# general
+#gpu_id: 0,1,2,3,4,5,6,7
+gpu_id: 0
+use_gpu: True
+seed: 2020
+state: INFO
+reproducibility: True
+data_path: '../recbole/dataset_example/'
+checkpoint_dir: 'saved/'
+show_progress: True
+save_dataset: True
+save_dataloaders: False
+
+# training settings
+epochs: 100
+train_batch_size: 256
+learner: adam
+learning_rate: 0.001
+eval_step: 1
+stopping_step: 10
+weight_decay: 0.0
+# evaluation settings
+neg_sampling: ~
+load_col:
+  inter: [user_id, item_id, timestamp]
+user_inter_num_interval: '[1,inf)'
+item_inter_num_interval: '[3,inf)'
+eval_args:
+  split:
+    LS: valid_and_test
+  group_by: user
+  order: TO
+  mode: full
+repeatable: True
+metrics: [MRR , NDCG , Hit]
+topk: [1, 5, 10, 50, 100]
+MAX_ITEM_LIST_LENGTH: 60
